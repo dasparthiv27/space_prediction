@@ -33,113 +33,83 @@
         .header {
             text-align: center;
             margin-bottom: 50px;
+            border-bottom: 1px solid #e5e5e7;
+            padding-bottom: 40px;
         }
 
         .rocket-icon {
-            font-size: 64px;
-            margin-bottom: 20px;
+            font-size: 48px;
+            margin-bottom: 16px;
             display: inline-block;
-            animation: float 3s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
         }
 
         .header h1 {
-            color: #ffffff;
-            font-size: 42px;
-            margin-bottom: 12px;
-            font-weight: 700;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #1d1d1f;
+            font-size: 36px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
         }
 
         .header p {
-            color: rgba(255, 255, 255, 0.7);
+            color: #6f6f77;
             font-size: 16px;
-            font-weight: 300;
-            letter-spacing: 0.5px;
+            font-weight: 400;
         }
 
         .metrics-section {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
             margin-bottom: 50px;
         }
 
         .metric-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            padding: 25px;
-            border-radius: 16px;
+            background: #fafafa;
+            padding: 28px;
+            border-radius: 10px;
             text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            cursor: pointer;
+            border: 1px solid #e5e5e7;
+            transition: all 0.2s ease;
         }
 
         .metric-card:hover {
-            background: rgba(255, 255, 255, 0.12);
-            border-color: rgba(102, 126, 234, 0.5);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            background: #f9f9fb;
+            border-color: #d2d2d7;
+            transform: translateY(-2px);
         }
 
         .metric-label {
             font-size: 12px;
-            color: rgba(255, 255, 255, 0.6);
+            color: #6f6f77;
             text-transform: uppercase;
-            font-weight: 600;
+            font-weight: 500;
             margin-bottom: 12px;
-            letter-spacing: 1px;
+            letter-spacing: 0.5px;
         }
 
         .metric-value {
             font-size: 32px;
-            font-weight: 700;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            font-weight: 600;
+            color: #1d1d1f;
         }
 
         .metric-value.high {
-            background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #34c759;
         }
 
         .metric-value.medium {
-            background: linear-gradient(135deg, #ff9800 0%, #fb8c00 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #f59e0b;
         }
 
         .metric-value.low {
-            background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #ef4444;
         }
 
         .form-section {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
-            margin-bottom: 40px;
-        }
-
-        .form-section {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 32px;
             margin-bottom: 40px;
         }
 
@@ -149,137 +119,134 @@
 
         label {
             display: block;
-            color: rgba(255, 255, 255, 0.9);
-            font-weight: 600;
+            color: #1d1d1f;
+            font-weight: 500;
             margin-bottom: 12px;
             font-size: 14px;
-            letter-spacing: 0.3px;
         }
 
         .input-wrapper {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 16px;
         }
 
         input[type="number"],
         input[type="range"] {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #ffffff;
-            border-radius: 10px;
+            background: #f5f5f7;
+            border: 1px solid #e5e5e7;
+            color: #1d1d1f;
+            border-radius: 8px;
             font-size: 14px;
-            transition: all 0.3s;
-            font-weight: 500;
+            transition: all 0.2s;
+            font-family: inherit;
         }
 
         input[type="number"] {
             width: 100%;
-            padding: 12px 16px;
+            padding: 12px 14px;
         }
 
         input[type="number"]:focus {
             outline: none;
-            border-color: rgba(102, 126, 234, 0.5);
-            background: rgba(102, 126, 234, 0.1);
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            border-color: #0071e3;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1);
         }
 
         input[type="range"] {
             width: 100%;
             padding: 8px;
             cursor: pointer;
-            height: 6px;
+            height: 5px;
             -webkit-appearance: none;
             appearance: none;
-            background: linear-gradient(to right, #667eea, #764ba2);
-            outline: none;
+            background: linear-gradient(to right, #0071e3 0%, #0071e3 100%);
         }
 
         input[type="range"]::-webkit-slider-thumb {
             -webkit-appearance: none;
             appearance: none;
-            width: 18px;
-            height: 18px;
+            width: 16px;
+            height: 16px;
             border-radius: 50%;
-            background: #667eea;
+            background: white;
+            border: 2px solid #0071e3;
             cursor: pointer;
-            box-shadow: 0 0 10px rgba(102, 126, 234, 0.5);
             transition: all 0.2s;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.2);
-            box-shadow: 0 0 15px rgba(102, 126, 234, 0.8);
+            transform: scale(1.1);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
         }
 
         input[type="range"]::-moz-range-thumb {
-            width: 18px;
-            height: 18px;
+            width: 16px;
+            height: 16px;
             border-radius: 50%;
-            background: #667eea;
+            background: white;
+            border: 2px solid #0071e3;
             cursor: pointer;
-            border: none;
-            box-shadow: 0 0 10px rgba(102, 126, 234, 0.5);
             transition: all 0.2s;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
         input[type="range"]::-moz-range-thumb:hover {
-            transform: scale(1.2);
-            box-shadow: 0 0 15px rgba(102, 126, 234, 0.8);
+            transform: scale(1.1);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
         }
 
         .help-text {
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.5);
-            margin-top: 6px;
-            font-weight: 400;
+            font-size: 13px;
+            color: #6f6f77;
+            margin-top: 8px;
         }
 
         .button-group {
             display: flex;
-            gap: 15px;
+            gap: 12px;
             margin-top: 40px;
             flex-wrap: wrap;
         }
 
         button {
             flex: 1;
-            min-width: 150px;
-            padding: 14px 28px;
+            min-width: 140px;
+            padding: 12px 24px;
             border: none;
-            border-radius: 12px;
-            font-size: 16px;
-            font-weight: 600;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 500;
             cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            letter-spacing: 0.5px;
+            transition: all 0.2s ease;
         }
 
         .btn-predict {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #0071e3;
             color: white;
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
         }
 
         .btn-predict:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+            background: #0077ed;
+            box-shadow: 0 4px 12px rgba(0, 113, 227, 0.2);
         }
 
         .btn-predict:active {
-            transform: translateY(-1px);
+            background: #0077ed;
+            transform: scale(0.98);
         }
 
         .btn-reset {
-            background: rgba(255, 255, 255, 0.1);
-            color: rgba(255, 255, 255, 0.9);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: #f5f5f7;
+            color: #1d1d1f;
+            border: 1px solid #e5e5e7;
         }
 
         .btn-reset:hover {
-            background: rgba(255, 255, 255, 0.15);
-            border-color: rgba(255, 255, 255, 0.3);
+            background: #efefef;
+            border-color: #d2d2d7;
         }
 
         button:disabled {
@@ -290,18 +257,18 @@
         .loading {
             display: none;
             text-align: center;
-            color: rgba(255, 255, 255, 0.8);
-            font-size: 16px;
+            color: #6f6f77;
+            font-size: 15px;
             margin-top: 30px;
         }
 
         .spinner {
-            border: 3px solid rgba(255, 255, 255, 0.1);
-            border-top: 3px solid #667eea;
+            border: 2px solid #e5e5e7;
+            border-top: 2px solid #0071e3;
             border-radius: 50%;
-            width: 40px;
-            height: 40px;
-            animation: spin 1s linear infinite;
+            width: 36px;
+            height: 36px;
+            animation: spin 0.8s linear infinite;
             margin: 0 auto 15px;
         }
 
@@ -313,18 +280,17 @@
         .result-container {
             display: none;
             margin-top: 30px;
-            padding: 30px;
-            border-radius: 16px;
+            padding: 32px;
+            border-radius: 10px;
             text-align: center;
-            animation: slideUp 0.5s ease-out;
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid #e5e5e7;
+            animation: slideUp 0.4s ease-out;
         }
 
         @keyframes slideUp {
             from {
                 opacity: 0;
-                transform: translateY(20px);
+                transform: translateY(10px);
             }
             to {
                 opacity: 1;
@@ -333,71 +299,75 @@
         }
 
         .result-container.success {
-            background: rgba(76, 175, 80, 0.2);
-            border-color: rgba(76, 175, 80, 0.4);
+            background: #f0fdf4;
+            border-color: #dcfce7;
         }
 
         .result-container.failure {
-            background: rgba(255, 107, 107, 0.2);
-            border-color: rgba(255, 107, 107, 0.4);
+            background: #fef2f2;
+            border-color: #fee2e2;
         }
 
         .result-icon {
-            font-size: 56px;
-            margin-bottom: 15px;
+            font-size: 48px;
+            margin-bottom: 12px;
             display: inline-block;
-            animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
-
-        @keyframes scaleIn {
-            from {
-                transform: scale(0);
-            }
-            to {
-                transform: scale(1);
-            }
         }
 
         .result-title {
-            font-size: 28px;
-            font-weight: 700;
-            color: #ffffff;
+            font-size: 26px;
+            font-weight: 600;
+            color: #1d1d1f;
             margin-bottom: 12px;
         }
 
+        .result-container.success .result-title {
+            color: #15803d;
+        }
+
+        .result-container.failure .result-title {
+            color: #991b1b;
+        }
+
         .result-confidence {
-            font-size: 18px;
-            color: rgba(255, 255, 255, 0.9);
-            font-weight: 600;
-            margin-bottom: 15px;
+            font-size: 16px;
+            color: #6f6f77;
+            font-weight: 500;
+            margin-bottom: 16px;
         }
 
         .confidence-bar {
             width: 100%;
-            height: 10px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 10px;
+            height: 8px;
+            background: #e5e5e7;
+            border-radius: 4px;
             overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.2);
         }
 
         .confidence-fill {
             height: 100%;
-            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
-            border-radius: 10px;
+            background: #0071e3;
+            border-radius: 4px;
             transition: width 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .result-container.success .confidence-fill {
+            background: #34c759;
+        }
+
+        .result-container.failure .confidence-fill {
+            background: #ef4444;
         }
 
         .error-message {
             display: none;
-            padding: 16px;
-            background: rgba(255, 107, 107, 0.15);
-            border: 1px solid rgba(255, 107, 107, 0.4);
-            border-radius: 10px;
-            color: rgba(255, 200, 200, 0.9);
+            padding: 14px;
+            background: #fef2f2;
+            border: 1px solid #fee2e2;
+            border-radius: 8px;
+            color: #b91c1c;
             font-size: 14px;
             margin-top: 20px;
-            backdrop-filter: blur(10px);
         }
 
         .error-message.show {
@@ -407,29 +377,33 @@
 
         @keyframes shake {
             0%, 100% { transform: translateX(0); }
-            25% { transform: translateX(-5px); }
-            75% { transform: translateX(5px); }
+            25% { transform: translateX(-4px); }
+            75% { transform: translateX(4px); }
         }
 
         .info-badge {
-            background: rgba(102, 126, 234, 0.2);
-            color: rgba(255, 255, 255, 0.8);
-            padding: 10px 16px;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            padding: 10px 14px;
             border-radius: 20px;
             font-size: 12px;
             font-weight: 500;
             display: inline-block;
             margin-top: 30px;
-            border: 1px solid rgba(102, 126, 234, 0.3);
+            border: 1px solid #e5e5e7;
         }
 
         @media (max-width: 768px) {
             .container {
-                padding: 30px;
+                padding: 40px 24px;
+            }
+
+            .header {
+                padding-bottom: 30px;
             }
 
             .header h1 {
-                font-size: 32px;
+                font-size: 28px;
             }
 
             .form-section {
@@ -445,6 +419,556 @@
             }
         }
     </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="rocket-icon">🚀</div>
+            <h1>Space Mission Predictor</h1>
+            <p>Predict mission success based on key parameters</p>
+        </div>
+
+        <div class="metrics-section" id="metricsSection">
+            <div class="metric-card">
+                <div class="metric-label">Accuracy</div>
+                <div class="metric-value" id="accuracyValue">-</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Precision</div>
+                <div class="metric-value" id="precisionValue">-</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Recall</div>
+                <div class="metric-value" id="recallValue">-</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">F1 Score</div>
+                <div class="metric-value" id="f1Value">-</div>
+            </div>
+        </div>
+
+        <form id="predictionForm">
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="reliability">Rocket Reliability (0-100)</label>
+                    <div class="input-wrapper">
+                        <input type="range" id="reliabilityRange" min="0" max="100" value="50">
+                        <input type="number" id="reliability" name="reliability" min="0" max="100" value="50">
+                    </div>
+                    <div class="help-text">Overall rocket system reliability</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="weather">Weather Score (0-100)</label>
+                    <div class="input-wrapper">
+                        <input type="range" id="weatherRange" min="0" max="100" value="75">
+                        <input type="number" id="weather" name="weather" min="0" max="100" value="75">
+                    </div>
+                    <div class="help-text">Launch day weather conditions</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="payload">Payload Weight (kg)</label>
+                    <input type="number" id="payload" name="payload" min="0" step="100" value="5000">
+                    <div class="help-text">Weight of payload in kilograms</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="success_rate">Previous Success Rate (0-100)</label>
+                    <div class="input-wrapper">
+                        <input type="range" id="successRange" min="0" max="100" value="80">
+                        <input type="number" id="success_rate" name="success_rate" min="0" max="100" value="80">
+                    </div>
+                    <div class="help-text">Historical mission success rate</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="fuel">Fuel Margin (0-20)</label>
+                    <div class="input-wrapper">
+                        <input type="range" id="fuelRange" min="0" max="20" value="10">
+                        <input type="number" id="fuel" name="fuel" min="0" max="20" step="0.1" value="10">
+                    </div>
+                    <div class="help-text">Fuel margin for mission</div>
+                </div>
+            </div>
+
+            <div class="error-message" id="errorMessage"></div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-predict" id="predictBtn">Predict Mission Success</button>
+                <button type="reset" class="btn-reset" id="resetBtn">Reset</button>
+            </div>
+        </form>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Analyzing mission parameters...</p>
+        </div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="result-icon" id="resultIcon"></div>
+            <div class="result-title" id="resultTitle"></div>
+            <div class="result-confidence">
+                Confidence: <span id="confidencePercentage">0</span>%
+            </div>
+            <div class="confidence-bar">
+                <div class="confidence-fill" id="confidenceFill"></div>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <div class="info-badge">✓ Connected to local API</div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadMetrics();
+        });
+
+        async function loadMetrics() {
+            try {
+                const response = await fetch('http://localhost:5000/metrics');
+                const data = await response.json();
+                if (response.ok) {
+                    displayMetrics(data);
+                }
+            } catch (error) {
+                console.error('Error loading metrics:', error);
+            }
+        }
+
+        function displayMetrics(data) {
+            const accuracy = (data.accuracy * 100).toFixed(2);
+            const precision = (data.precision * 100).toFixed(2);
+            const recall = (data.recall * 100).toFixed(2);
+            const f1 = (data.f1_score * 100).toFixed(2);
+            
+            document.getElementById('accuracyValue').textContent = accuracy + '%';
+            document.getElementById('precisionValue').textContent = precision + '%';
+            document.getElementById('recallValue').textContent = recall + '%';
+            document.getElementById('f1Value').textContent = f1 + '%';
+            
+            const setMetricColor = (elementId, value) => {
+                const elem = document.getElementById(elementId);
+                elem.classList.remove('high', 'medium', 'low');
+                if (value >= 85) elem.classList.add('high');
+                else if (value >= 70) elem.classList.add('medium');
+                else elem.classList.add('low');
+            };
+            
+            setMetricColor('accuracyValue', parseFloat(accuracy));
+            setMetricColor('precisionValue', parseFloat(precision));
+            setMetricColor('recallValue', parseFloat(recall));
+            setMetricColor('f1Value', parseFloat(f1));
+        }
+
+        const rangeInputs = [
+            { range: 'reliabilityRange', number: 'reliability' },
+            { range: 'weatherRange', number: 'weather' },
+            { range: 'successRange', number: 'success_rate' },
+            { range: 'fuelRange', number: 'fuel' }
+        ];
+
+        rangeInputs.forEach(({ range, number }) => {
+            const rangeElem = document.getElementById(range);
+            const numberElem = document.getElementById(number);
+
+            rangeElem.addEventListener('input', () => {
+                numberElem.value = rangeElem.value;
+            });
+
+            numberElem.addEventListener('input', () => {
+                const value = Math.max(rangeElem.min, Math.min(rangeElem.max, numberElem.value));
+                rangeElem.value = value;
+            });
+        });
+
+        document.getElementById('predictionForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            await makePrediction();
+        });
+
+        document.getElementById('resetBtn').addEventListener('click', () => {
+            resetForm();
+        });
+
+        function resetForm() {
+            document.getElementById('predictionForm').reset();
+            document.getElementById('resultContainer').style.display = 'none';
+            document.getElementById('errorMessage').classList.remove('show');
+            
+            document.getElementById('reliabilityRange').value = 50;
+            document.getElementById('weatherRange').value = 75;
+            document.getElementById('successRange').value = 80;
+            document.getElementById('fuelRange').value = 10;
+            document.getElementById('payload').value = 5000;
+            document.getElementById('fuel').value = 10;
+        }
+
+        async function makePrediction() {
+            const reliability = parseFloat(document.getElementById('reliability').value);
+            const weather = parseFloat(document.getElementById('weather').value);
+            const payload = parseFloat(document.getElementById('payload').value);
+            const success_rate = parseFloat(document.getElementById('success_rate').value);
+            const fuel = parseFloat(document.getElementById('fuel').value);
+
+            const error = validateInputs(reliability, weather, payload, success_rate, fuel);
+            if (error) {
+                showError(error);
+                return;
+            }
+
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('resultContainer').style.display = 'none';
+            document.getElementById('errorMessage').classList.remove('show');
+
+            try {
+                const response = await fetch('http://localhost:5000/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ reliability, weather, payload, success_rate, fuel })
+                });
+
+                const data = await response.json();
+                if (!response.ok) throw new Error(data.error || 'Prediction failed');
+                displayResult(data);
+            } catch (error) {
+                showError(error.message || 'Failed to connect to API. Make sure Flask server is running.');
+            } finally {
+                document.getElementById('loading').style.display = 'none';
+            }
+        }
+
+        function validateInputs(reliability, weather, payload, success_rate, fuel) {
+            if (isNaN(reliability) || reliability < 0 || reliability > 100) return 'Rocket Reliability must be between 0 and 100';
+            if (isNaN(weather) || weather < 0 || weather > 100) return 'Weather Score must be between 0 and 100';
+            if (isNaN(payload) || payload < 0) return 'Payload Weight must be positive';
+            if (isNaN(success_rate) || success_rate < 0 || success_rate > 100) return 'Previous Success Rate must be between 0 and 100';
+            if (isNaN(fuel) || fuel < 0 || fuel > 20) return 'Fuel Margin must be between 0 and 20';
+            return null;
+        }
+
+        function displayResult(data) {
+            const resultContainer = document.getElementById('resultContainer');
+            const isSuccess = data.success;
+            const confidence = data.confidence;
+
+            resultContainer.className = 'result-container ' + (isSuccess ? 'success' : 'failure');
+            document.getElementById('resultIcon').textContent = isSuccess ? '✓' : '⚠';
+            document.getElementById('resultTitle').textContent = isSuccess ? 'Mission Success!' : 'Mission Risk Alert';
+            document.getElementById('confidencePercentage').textContent = confidence.toFixed(2);
+            
+            const confidenceFill = document.getElementById('confidenceFill');
+            confidenceFill.style.width = '0%';
+            setTimeout(() => {
+                confidenceFill.style.width = confidence + '%';
+            }, 100);
+
+            resultContainer.style.display = 'block';
+        }
+
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            errorDiv.textContent = message;
+            errorDiv.classList.add('show');
+        }
+    </script>
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,sans-serif;
+    background:#f4f6f8;
+    min-height:100vh;
+    padding:30px;
+    color:#333;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.rocket-icon{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.header h1{
+    color:#222;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+    font-size:15px;
+}
+
+.metrics-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.metric-card{
+    background:#fafafa;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    transition:.2s;
+}
+
+.metric-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.metric-label{
+    color:#666;
+    font-size:12px;
+    font-weight:600;
+    text-transform:uppercase;
+    margin-bottom:10px;
+}
+
+.metric-value{
+    font-size:28px;
+    font-weight:700;
+    color:#222;
+}
+
+.metric-value.high{
+    color:#2e7d32;
+}
+
+.metric-value.medium{
+    color:#ef6c00;
+}
+
+.metric-value.low{
+    color:#c62828;
+}
+
+.form-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.form-group{
+    margin-bottom:10px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#333;
+    font-weight:600;
+}
+
+.input-wrapper{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+input[type="number"]{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    font-size:14px;
+}
+
+input[type="number"]:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+input[type="range"]{
+    width:100%;
+    cursor:pointer;
+}
+
+.help-text{
+    margin-top:5px;
+    font-size:12px;
+    color:#6b7280;
+}
+
+.button-group{
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+button{
+    flex:1;
+    min-width:180px;
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn-predict{
+    background:#2563eb;
+    color:white;
+}
+
+.btn-predict:hover{
+    background:#1d4ed8;
+}
+
+.btn-reset{
+    background:#f3f4f6;
+    color:#333;
+    border:1px solid #d1d5db;
+}
+
+.btn-reset:hover{
+    background:#e5e7eb;
+}
+
+.loading{
+    display:none;
+    text-align:center;
+    margin-top:25px;
+}
+
+.spinner{
+    width:35px;
+    height:35px;
+    margin:auto;
+    border:4px solid #ddd;
+    border-top:4px solid #2563eb;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.result-container{
+    display:none;
+    margin-top:25px;
+    padding:25px;
+    border-radius:8px;
+    text-align:center;
+}
+
+.result-container.success{
+    background:#ecfdf5;
+    border:1px solid #86efac;
+}
+
+.result-container.failure{
+    background:#fef2f2;
+    border:1px solid #fca5a5;
+}
+
+.result-icon{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.result-title{
+    font-size:24px;
+    font-weight:700;
+    color:#222;
+}
+
+.result-confidence{
+    color:#555;
+    margin:10px 0;
+}
+
+.confidence-bar{
+    width:100%;
+    height:10px;
+    background:#e5e7eb;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.confidence-fill{
+    height:100%;
+    background:#2563eb;
+    width:0;
+    transition:.5s;
+}
+
+.error-message{
+    display:none;
+    background:#fee2e2;
+    color:#b91c1c;
+    border:1px solid #fca5a5;
+    padding:12px;
+    border-radius:6px;
+    margin-top:20px;
+}
+
+.error-message.show{
+    display:block;
+}
+
+.info-badge{
+    display:inline-block;
+    margin-top:25px;
+    padding:8px 14px;
+    border-radius:20px;
+    background:#f3f4f6;
+    border:1px solid #d1d5db;
+    color:#555;
+    font-size:13px;
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:25px;
+    }
+
+    .header h1{
+        font-size:28px;
+    }
+
+    .form-section{
+        grid-template-columns:1fr;
+    }
+
+    .metrics-section{
+        grid-template-columns:1fr 1fr;
+    }
+
+    button{
+        min-width:100%;
+    }
+}
+</style>
 </head>
 <body>
     <div class="container">
